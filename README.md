@@ -1,4 +1,3 @@
-
 <h1 align="center">Zestwell – Citrus Season</h1>
 
 <p align="center">
@@ -19,11 +18,15 @@
 <h2>Tech Stack</h2>
 <p>HTML · CSS · JavaScript · Three.js</p>
 
+
 <h2>Note</h2>
 <p>
-  This project is a personal recreation inspired by an existing website,
-  created for learning and practice. It is not affiliated with the original website.
+  This project is frontend-only and does not have a backend or database.
+  All features, including authentication, saved prints, and shopping bag,
+  use browser Local Storage. Data is stored locally in the user's browser.
+  Checkout is for demonstration purposes only and does not process real payments.
 </p>
+
 
 <h2>License</h2>
 <p>Licensed under the MIT License. See <a href="LICENSE">LICENSE</a> for details.</p>
